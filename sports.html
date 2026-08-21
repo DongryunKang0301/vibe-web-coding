@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXPLAY에서 즐길 수 있는 10가지 VR 스포츠 시뮬레이션을 소개합니다.">
+  <title>Sports — NEXPLAY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="subpage sports-page">
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="NEXPLAY 홈">
+      <span class="brand-mark"><i></i><i></i></span>NEXPLAY
+    </a>
+    <nav class="desktop-nav" aria-label="주 메뉴">
+      <a href="experience.html">Experience</a>
+      <a class="is-active" href="sports.html" aria-current="page">Sports</a>
+      <a href="index.html#technology">Technology</a>
+      <a href="index.html#venues">Venues</a>
+    </nav>
+    <a href="index.html#contact" class="nav-cta">체험 예약 ↗</a>
+    <button class="menu-button" aria-label="메뉴 열기" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="sports-hero" aria-labelledby="sports-title">
+      <div class="sports-hero__grid" aria-hidden="true"></div>
+      <div class="sports-hero__content">
+        <p class="kicker">SIMULATION ROSTER</p>
+        <h1 id="sports-title">엘리트<br><span>피지컬 엔진</span></h1>
+        <p>10가지 스포츠의 고유한 물리와 경기 감각을 정밀하게 구현했습니다. 원하는 종목을 선택하고, 가장 몰입감 있는 트레이닝을 시작하세요.</p>
+        <div class="sports-hero__actions">
+          <a class="button primary" href="#sports-roster">종목 선택하기 <span>↓</span></a>
+          <a class="button secondary" href="#signature-engine">엔진 살펴보기 <span>→</span></a>
+        </div>
+      </div>
+      <div class="sports-hero__target" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="sports-roster" id="sports-roster" aria-labelledby="roster-title">
+      <div class="section-intro">
+        <p class="kicker">SELECT PROTOCOL</p>
+        <h2 id="roster-title">오늘의 경기를<br><span>선택하세요.</span></h2>
+        <p>각 종목은 실제 경기 환경과 움직임 데이터를 바탕으로 설계되었습니다.</p>
+      </div>
+
+      <ul class="sport-roster-grid" aria-label="시뮬레이션 종목">
+        <li class="sport-roster-card is-selected"><span class="sport-roster-card__icon" aria-hidden="true">◌</span><h3>야구</h3><p>타격과 투구의 궤적</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">◉</span><h3>농구</h3><p>슈팅과 코트 동선</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">◒</span><h3>복싱</h3><p>펀치와 회피 반응</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">⌐</span><h3>골프</h3><p>클럽과 볼의 궤도</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">⌁</span><h3>태권도</h3><p>정확한 발차기 동작</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">⬡</span><h3>축구</h3><p>볼 컨트롤과 슈팅</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">≈</span><h3>수영</h3><p>스트로크와 영법 리듬</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">◍</span><h3>배구</h3><p>스파이크와 블로킹</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">⊹</span><h3>유도</h3><p>중심 이동과 메치기</p></li>
+        <li class="sport-roster-card"><span class="sport-roster-card__icon" aria-hidden="true">⊘</span><h3>테니스</h3><p>스윙과 볼 회전</p></li>
+      </ul>
+    </section>
+
+    <section class="signature-engine" id="signature-engine" aria-labelledby="signature-title">
+      <div class="signature-engine__diagram" aria-hidden="true">
+        <div class="signature-engine__grid"></div>
+        <div class="signature-engine__orbit"></div>
+        <span class="signature-engine__ball"></span>
+      </div>
+      <div class="signature-engine__content">
+        <p class="kicker">SIGNATURE PHYSICS ENGINE</p>
+        <h2 id="signature-title">보이는 것을 넘어,<br><span>느껴지는 경기로.</span></h2>
+        <p>공의 비행, 바운드, 회전과 신체의 운동량을 하나의 흐름으로 계산합니다. 눈앞의 가상 공간에서 실제 경기와 가까운 반응을 경험하세요.</p>
+        <dl class="signature-engine__metrics">
+          <div><dt>ACCURACY</dt><dd>99.8<small>%</small></dd></div>
+          <div><dt>LATENCY</dt><dd>&lt; 5<small>ms</small></dd></div>
+          <div><dt>FORCE SCALE</dt><dd>120<small>Hz</small></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sports-next" aria-labelledby="sports-next-title">
+      <p class="kicker">READY FOR THE NEXT ROUND?</p>
+      <h2 id="sports-next-title">움직일 준비가 됐다면,<br><span>이제 직접 플레이하세요.</span></h2>
+      <a class="button primary large" href="index.html#contact">체험 예약하기 <span>→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i></span>NEXPLAY</a>
+    <p>© 2026 NEXPLAY. ALL RIGHTS RESERVED.</p>
+    <div><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Privacy</a></div>
+  </footer>
+</body>
+</html>
